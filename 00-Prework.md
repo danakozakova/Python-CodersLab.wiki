@@ -79,3 +79,5 @@ Tri cvičenia na konci
 * Rozdíly mezi append() a extend() (s ukázkami)
 ** Kontrola:**
 * Operátor in a not in
+
+## [TEST 03 Textové řetzce ˇa seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
