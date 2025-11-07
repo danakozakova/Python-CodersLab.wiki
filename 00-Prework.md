@@ -49,7 +49,7 @@ Tri cvičenia na konci
 ## [TEST 03 Operace s čísly ](https://forms.gle/dg2DCTcv1ZKniMaL7)
 
 ## Stringy a seznamy
-### [Notebook 02_03](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_stringy_a_seznamy.ipynb)
+### [Notebook 02_03 Stringy a seznamy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_stringy_a_seznamy.ipynb)
 #### ČÁST 1: STRINGY (Textové řetězce)
 **Základy:**
 * Vytváření stringů ('...' vs "...")
@@ -86,14 +86,14 @@ Tri cvičenia na konci
 
 # 04 (LMS: Flow control)
 ## Podmínky if, elif, else
-### [Notebook 04_01](https://github.com/danakozakova/Python-CodersLab/blob/main/04_01_podminky_if_elif_else)
+### [Notebook 04_01 Podmínky IF/ELIF/ELSE](https://github.com/danakozakova/Python-CodersLab/blob/main/04_01_podminky_if_elif_else)
 * Základní podmínky a porovnávací operátory
 * Logické operátory (and, or, not)
 * Vnořené podmínky
 * Pravdivostní hodnoty v Pythonu
 
 ## Cyklus FOR
-### [Notebook 04_02](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_for)
+### [Notebook 04_02 Cyklus FOR](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_for)
 * Procházení seznamů, stringů
 * Funkce range() (všechny varianty)
 * Vnořené cykly
@@ -101,7 +101,7 @@ Tri cvičenia na konci
 * List comprehension
 
 ## Cyklus WHILE
-### [Notebook 04_03](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_while)
+### [Notebook 04_03 Cyklus WHILE](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_while)
 * Základní syntaxe
 * Porovnání for vs while
 * Validace vstupu, nekonečné cykly
