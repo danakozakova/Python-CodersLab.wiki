@@ -85,16 +85,31 @@ Tri cvičenia na konci
 # 03 (LMS: Standard library)
 ## Vstup, výstup, konverze
 ### [Notebook 03_01 Vstup, výstup, konverze](https://github.com/danakozakova/Python-CodersLab/blob/main/03_01_vstup_vystup_a_konverze.ipynb)
+* Funkce print() - základní i pokročilé použití
+* F-stringy pro formátování výstupu
+* Funkce input() - získávání dat od uživatele
+* Konverze typů: int(), float(), str(), bool()
+* Aritmetické operátory a zkrácené zápisy (+=, -=, atď.)
+
+TEST - TBD 
 
 ## Užitečné funkce knihovny
 ### [Notebook 03_02 Užitečné funkce](https://github.com/danakozakova/Python-CodersLab/blob/main/03_02_uzitecne_funkce_knihovny.ipynb)
+* Matematické funkce: abs(), min(), max(), sum(), round()
+* Funkce pro kolekce: len(), sorted(), reversed()
+* Funkce type() pro zjištění datového typu
+* Kombinování funkcí pro složitější operace
+
+TEST TBD
 
 # 04 (LMS: Flow control)
 ## Podmínky if, elif, else
 ### [Notebook 04_01 Podmínky IF/ELIF/ELSE](https://github.com/danakozakova/Python-CodersLab/blob/main/04_01_podminky_if_elif_else.ipynb)
 * Základní podmínky a porovnávací operátory
 * Logické operátory (and, or, not)
+* Bloky kódu a odsazení (indentation)
 * Vnořené podmínky
+* Klíčové slovo pass
 * Pravdivostní hodnoty v Pythonu
 
 ## Cyklus FOR
