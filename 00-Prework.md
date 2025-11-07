@@ -13,8 +13,8 @@ Tri cvičenia na konci
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/3da21c01-5ca3-4497-924f-e0fadd0bde78" />
 
 # 02 Proměnné a datové typy (LMS: Data types in Python)
-## [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
-
+## Numerick0 datové typy
+### [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
 1. Zjišťování typů - ukázky s type() pro int, float, str
 2. Zobrazování výstupů - demonstrace, že Python vypíše jen poslední hodnotu bez print()
 3. Uvozovky - že je jedno jestli 'text' nebo "text"
@@ -28,15 +28,15 @@ Tri cvičenia na konci
 - Speciální znaky %% (nefunguje)
 - Nesmyslné názvy asdf
 - Diakritika uživatel
-- 14. Konstanty - FINAL_ANSWER = 42 s vysvětlením, že Python to nevynucuje
-7. Sekce "Rezervovaná slova (keywords)" s kompletním seznamem všech 35 rezervovaných slov Pythonu
-8. Tři ukázkové buňky s pokusy použít for, if a class jako názvy proměnných
-9. Vysvětlení chyby - že Python vrátí SyntaxError: invalid syntax
+7. Konstanty 
+8. Sekce "Rezervovaná slova (keywords)" s kompletním seznamem všech 35 rezervovaných slov Pythonu
+9. Tři ukázkové buňky s pokusy použít for, if a class jako názvy proměnných
+10. Vysvětlení chyby - že Python vrátí SyntaxError: invalid syntax
 
-## [TEST 02 Datové typy(slido)](https://app.sli.do/event/11x7m15nqAsVDkFt1yMJFP)
+### [TEST 02 Datové typy(slido)](https://app.sli.do/event/11x7m15nqAsVDkFt1yMJFP)
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/5e71778a-0bac-4994-abe5-2b0cdf99708f" />
 
-## [Notebook 02_02 Operace s čísly](https://github.com/danakozakova/Python-CodersLab/blob/main/02_02_operace_s_cisly.ipynb)
+### [Notebook 02_02 Operace s čísly](https://github.com/danakozakova/Python-CodersLab/blob/main/02_02_operace_s_cisly.ipynb)
 1. Základní aritmetické operace (+, -, *, /)
 2. Celočíselné dělení (//) s vysvětlením rozdílu oproti běžnému dělení
 3. Modulo (%) - zbytek po dělení, včetně praktického použití (sudé/liché číslo)
