@@ -1,4 +1,4 @@
-# JupyterLab - prostředí (LMS: Introduction to programming / Python)
+# 01 JupyterLab - prostředí (LMS: Introduction to programming / Python)
 ## [Notebook 01 - Příprava na práci v **JupyterLab**: ](https://github.com/danakozakova/Python-CodersLab/blob/main/01_uvod_jupyter_lab.ipynb)
 1. Viacúrovňové nadpisy (H1, H2, H3) -  nastavovanie Markdown buniek
 2. Prehľad klávesových skratiek - skratky A, B, M, Y, C, V, X, DD, Z
@@ -12,7 +12,7 @@ Tri cvičenia na konci
 ## [TEST 01 (slido)](https://app.sli.do/event/mfg1kyKNEqqjrKzY5DSrgN)
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/3da21c01-5ca3-4497-924f-e0fadd0bde78" />
 
-# Proměnné a datové typy (LMS: Data types in Python)
+# 02 Proměnné a datové typy (LMS: Data types in Python)
 ## [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
 
 1. Zjišťování typů - ukázky s type() pro int, float, str
@@ -81,3 +81,6 @@ Tri cvičenia na konci
 * Operátor in a not in
 
 ### [TEST 03 Textové řetzce ˇa seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
+
+# 03 (LMS: Standard library)
+# 04 (LMS: Flow control)
