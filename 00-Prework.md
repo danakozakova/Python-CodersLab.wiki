@@ -83,10 +83,15 @@ Tri cvičenia na konci
 ### [TEST 03 Textové řetězce a seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
 
 # 03 (LMS: Standard library)
+## Vstup, výstup, konverze
+### [Notebook 03_01 Vstup, výstup, konverze](https://github.com/danakozakova/Python-CodersLab/blob/main/03_01_vstup_vystup_a_konverze.ipynb)
+
+## Užitečné funkce knihovny
+### [Notebook 03_02 Užitečné funkce](https://github.com/danakozakova/Python-CodersLab/blob/main/03_02_uzitecne_funkce_knihovny.ipynb)
 
 # 04 (LMS: Flow control)
 ## Podmínky if, elif, else
-### [Notebook 04_01 Podmínky IF/ELIF/ELSE](https://github.com/danakozakova/Python-CodersLab/blob/main/04_01_podminky_if_elif_else)
+### [Notebook 04_01 Podmínky IF/ELIF/ELSE](https://github.com/danakozakova/Python-CodersLab/blob/main/04_01_podminky_if_elif_else.ipynb)
 * Základní podmínky a porovnávací operátory
 * Logické operátory (and, or, not)
 * Vnořené podmínky
@@ -101,7 +106,7 @@ Tri cvičenia na konci
 * List comprehension
 
 ## Cyklus WHILE
-### [Notebook 04_03 Cyklus WHILE](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_while)
+### [Notebook 04_03 Cyklus WHILE](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_while.ipynb)
 * Základní syntaxe
 * Porovnání for vs while
 * Validace vstupu, nekonečné cykly
