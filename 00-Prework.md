@@ -100,7 +100,7 @@ Tri cvičenia na konci
 * enumerate(), break, continue
 * List comprehension
 
-## Cyklus WHILW
+## Cyklus WHILE
 ### [Notebook 04_03](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_while)
 * Základní syntaxe
 * Porovnání for vs while
