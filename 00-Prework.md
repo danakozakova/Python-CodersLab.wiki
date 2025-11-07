@@ -13,7 +13,7 @@ Tri cvičenia na konci
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/3da21c01-5ca3-4497-924f-e0fadd0bde78" />
 
 # 02 Proměnné a datové typy (LMS: Data types in Python)
-## Numerick0 datové typy
+## Numerické datové typy
 ### [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
 1. Zjišťování typů - ukázky s type() pro int, float, str
 2. Zobrazování výstupů - demonstrace, že Python vypíše jen poslední hodnotu bez print()
