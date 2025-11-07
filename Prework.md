@@ -1,6 +1,6 @@
 # Prework
 ## JupyterLab - prostředí
-### [Notebook 01 - Príprava na prácu v **JupyterLab**: ](https://github.com/danakozakova/Python-CodersLab/blob/main/01_uvod_jupyter_lab.ipynb)
+### [Notebook 01 - Příprava na práci v **JupyterLab**: ](https://github.com/danakozakova/Python-CodersLab/blob/main/01_uvod_jupyter_lab.ipynb)
 1. Viacúrovňové nadpisy (H1, H2, H3) -  nastavovanie Markdown buniek
 2. Prehľad klávesových skratiek - skratky A, B, M, Y, C, V, X, DD, Z
 3. Jednoduché príklady kódu: 
