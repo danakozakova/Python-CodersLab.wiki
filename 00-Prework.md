@@ -1,4 +1,4 @@
-# JupyterLab - prostředí
+# JupyterLab - prostředí (LMS: Introduction to programming / Python)
 ## [Notebook 01 - Příprava na práci v **JupyterLab**: ](https://github.com/danakozakova/Python-CodersLab/blob/main/01_uvod_jupyter_lab.ipynb)
 1. Viacúrovňové nadpisy (H1, H2, H3) -  nastavovanie Markdown buniek
 2. Prehľad klávesových skratiek - skratky A, B, M, Y, C, V, X, DD, Z
@@ -12,7 +12,7 @@ Tri cvičenia na konci
 ## [TEST 01 (slido)](https://app.sli.do/event/mfg1kyKNEqqjrKzY5DSrgN)
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/3da21c01-5ca3-4497-924f-e0fadd0bde78" />
 
-# Proměnné a datové typy
+# Proměnné a datové typy (LMS: Data types in Python)
 ## [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
 
 1. Zjišťování typů - ukázky s type() pro int, float, str
@@ -48,9 +48,9 @@ Tri cvičenia na konci
 
 ## [TEST 03 Operace s čísly ](https://forms.gle/dg2DCTcv1ZKniMaL7)
 
-# Stringy a seznamy
-## [Notebook 02_03](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_stringy_a_seznamy.ipynb)
-### ČÁST 1: STRINGY (Textové řetězce)
+## Stringy a seznamy
+### [Notebook 02_03](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_stringy_a_seznamy.ipynb)
+#### ČÁST 1: STRINGY (Textové řetězce)
 **Základy:**
 * Vytváření stringů ('...' vs "...")
 * Víceřádkové stringy ("""...""")
@@ -65,7 +65,7 @@ Tri cvičenia na konci
 * .upper(), .lower(), .capitalize(), .strip()
 * Vysvětlení, že stringy jsou immutable
 
-### ČÁST 2: SEZNAMY (Lists)
+#### ČÁST 2: SEZNAMY (Lists)
 **Základy:**
 * Vytváření seznamů
 * Indexování (pozitivní i negativní)
@@ -80,4 +80,4 @@ Tri cvičenia na konci
 ** Kontrola:**
 * Operátor in a not in
 
-## [TEST 03 Textové řetzce ˇa seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
+### [TEST 03 Textové řetzce ˇa seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
