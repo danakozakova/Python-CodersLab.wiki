@@ -80,7 +80,30 @@ Tri cvičenia na konci
 ** Kontrola:**
 * Operátor in a not in
 
-### [TEST 03 Textové řetzce ˇa seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
+### [TEST 03 Textové řetězce a seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
 
 # 03 (LMS: Standard library)
+
 # 04 (LMS: Flow control)
+## Podmínky if, elif, else
+### [Notebook 04_01](https://github.com/danakozakova/Python-CodersLab/blob/main/04_01_podminky_if_elif_else)
+* Základní podmínky a porovnávací operátory
+* Logické operátory (and, or, not)
+* Vnořené podmínky
+* Pravdivostní hodnoty v Pythonu
+
+## Cyklus FOR
+### [Notebook 04_02](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_for)
+* Procházení seznamů, stringů
+* Funkce range() (všechny varianty)
+* Vnořené cykly
+* enumerate(), break, continue
+* List comprehension
+
+## Cyklus WHILW
+### [Notebook 04_03](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_while)
+* Základní syntaxe
+* Porovnání for vs while
+* Validace vstupu, nekonečné cykly
+* Pattern while True s break
+* Časté chyby a jak se jim vyhnout
