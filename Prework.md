@@ -1,5 +1,6 @@
 # Prework
-## [Notebook 01 - Príprava na prácu v **JupyterLab**: ](https://github.com/danakozakova/Python-CodersLab/blob/main/01_uvod_jupyter_lab.ipynb)
+## JupyterLab - prostředí
+### [Notebook 01 - Príprava na prácu v **JupyterLab**: ](https://github.com/danakozakova/Python-CodersLab/blob/main/01_uvod_jupyter_lab.ipynb)
 1. Viacúrovňové nadpisy (H1, H2, H3) -  nastavovanie Markdown buniek
 2. Prehľad klávesových skratiek - skratky A, B, M, Y, C, V, X, DD, Z
 3. Jednoduché príklady kódu: 
@@ -9,10 +10,11 @@
 - Práca s textom
 Tri cvičenia na konci
 
-## [Test 1 (slido)](https://app.sli.do/event/mfg1kyKNEqqjrKzY5DSrgN)
+### [TEST 01 (slido)](https://app.sli.do/event/mfg1kyKNEqqjrKzY5DSrgN)
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/3da21c01-5ca3-4497-924f-e0fadd0bde78" />
 
-## [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
+## Proměnné a datové typy
+### [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
 
 1. Zjišťování typů - ukázky s type() pro int, float, str
 2. Zobrazování výstupů - demonstrace, že Python vypíše jen poslední hodnotu bez print()
@@ -32,10 +34,10 @@ Tri cvičenia na konci
 8. Tři ukázkové buňky s pokusy použít for, if a class jako názvy proměnných
 9. Vysvětlení chyby - že Python vrátí SyntaxError: invalid syntax
 
-## [Test 2 (slido)](https://app.sli.do/event/11x7m15nqAsVDkFt1yMJFP)
+### [TEST 02 Datové typy(slido)](https://app.sli.do/event/11x7m15nqAsVDkFt1yMJFP)
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/5e71778a-0bac-4994-abe5-2b0cdf99708f" />
 
-## [Notebook 02_02 Vlastní operace s čísly](https://github.com/danakozakova/Python-CodersLab/blob/main/02_02_vlastne_operace_s_cisly.ipynb)
+### [Notebook 02_02 Operace s čísly](https://github.com/danakozakova/Python-CodersLab/blob/main/02_02_operace_s_cisly.ipynb)
 1. Základní aritmetické operace (+, -, *, /)
 2. Celočíselné dělení (//) s vysvětlením rozdílu oproti běžnému dělení
 3. Modulo (%) - zbytek po dělení, včetně praktického použití (sudé/liché číslo)
@@ -45,8 +47,11 @@ Tri cvičenia na konci
 7. Chyby - dělení nulou (ZeroDivisionError)
 8. Zkrácené operátory (+=, -=, *=, /=, **=)
 
-## [Notebook 02_03](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_vlastne_stringy_a_seznamy.ipynb)
-### ČÁST 1: STRINGY (Textové řetězce)
+### [TEST 03 Operace s čísly ](https://forms.gle/dg2DCTcv1ZKniMaL7)
+
+## Stringy a seznamy
+### [Notebook 02_03](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_stringy_a_seznamy.ipynb)
+#### ČÁST 1: STRINGY (Textové řetězce)
 **Základy:**
 * Vytváření stringů ('...' vs "...")
 * Víceřádkové stringy ("""...""")
@@ -61,7 +66,7 @@ Tri cvičenia na konci
 * .upper(), .lower(), .capitalize(), .strip()
 * Vysvětlení, že stringy jsou immutable
 
-### ČÁST 2: SEZNAMY (Lists)
+#### ČÁST 2: SEZNAMY (Lists)
 **Základy:**
 * Vytváření seznamů
 * Indexování (pozitivní i negativní)
