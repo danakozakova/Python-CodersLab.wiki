@@ -46,4 +46,32 @@ Tri cvičenia na konci
 8. Zkrácené operátory (+=, -=, *=, /=, **=)
 
 ## [Notebook 02_03](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_vlastne_stringy_a_seznamy.ipynb)
+### ČÁST 1: STRINGY (Textové řetězce)
+**Základy:**
+* Vytváření stringů ('...' vs "...")
+* Víceřádkové stringy ("""...""")
+* Escape sekvence (\n, \t, \")
+* Raw stringy (r"...")
+**Operace:**
+* Spojování (+) a opakování (*)
+* Funkce len()
+* Indexování (pozitivní i negativní)
+* F-stringy pro formátování
+**Metody:**
+* .upper(), .lower(), .capitalize(), .strip()
+* Vysvětlení, že stringy jsou immutable
 
+### ČÁST 2: SEZNAMY (Lists)
+**Základy:**
+* Vytváření seznamů
+* Indexování (pozitivní i negativní)
+* Změna prvků (seznamy jsou mutable)
+* Funkce len()
+**Operace:**
+* Spojování (+) a opakování (*)
+**Metody:**
+* Přidávání: .append(), .extend(), .insert()
+* Odebírání: .remove(), .pop()
+* Rozdíly mezi append() a extend() (s ukázkami)
+** Kontrola:**
+* Operátor in a not in
