@@ -1,4 +1,5 @@
 # 01 JupyterLab - prostředí (LMS: Introduction to programming / Python)
+[LMS](https://lms.coderslab.cz/material/304/4-2/813410f1-5b9a-4f1d-82fe-ac63f6990b98)
 ## [Notebook 01 - Příprava na práci v **JupyterLab**: ](https://github.com/danakozakova/Python-CodersLab/blob/main/01_uvod_jupyter_lab.ipynb)
 1. Viacúrovňové nadpisy (H1, H2, H3) -  nastavovanie Markdown buniek
 2. Prehľad klávesových skratiek - skratky A, B, M, Y, C, V, X, DD, Z
@@ -12,7 +13,8 @@ Tri cvičenia na konci
 ## [TEST 01](https://forms.gle/psFdEVvXcSuXBqPn9)
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/3da21c01-5ca3-4497-924f-e0fadd0bde78" />
 
-# 02 Proměnné a datové typy (LMS: Data types in Python)
+# 02 LMS: Data types in Python - Proměnné a datové typy
+[LMS](https://lms.coderslab.cz/material/304/4-2/54668b88-7385-43c6-a581-64898a460c2f)
 ## Numerické datové typy
 ### [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
 1. Zjišťování typů - ukázky s type() pro int, float, str
