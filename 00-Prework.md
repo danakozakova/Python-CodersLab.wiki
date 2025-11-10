@@ -80,7 +80,7 @@ Tri cvičenia na konci
 ** Kontrola:**
 * Operátor in a not in
 
-### [TEST 03 Textové řetězce a seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
+### [TEST 04 Textové řetězce a seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
 
 # 03 (LMS: Standard library)
 ## Vstup, výstup, konverze
@@ -91,7 +91,7 @@ Tri cvičenia na konci
 * Konverze typů: int(), float(), str(), bool()
 * Aritmetické operátory a zkrácené zápisy (+=, -=, atď.)
 
-TEST - TBD 
+### [TEST 05 Vstup, výstup a konverze typů](https://forms.gle/553jZZjhXr8xT9A7A)
 
 ## Užitečné funkce knihovny
 ### [Notebook 03_02 Užitečné funkce](https://github.com/danakozakova/Python-CodersLab/blob/main/03_02_uzitecne_funkce_knihovny.ipynb)
@@ -100,7 +100,7 @@ TEST - TBD
 * Funkce type() pro zjištění datového typu
 * Kombinování funkcí pro složitější operace
 
-TEST TBD
+### [TEST 06 Užitečné funkce standardní knihovny ](https://forms.gle/15stTSx3PZC59JPh7)
 
 # 04 (LMS: Flow control)
 ## Podmínky if, elif, else
