@@ -9,7 +9,7 @@
 - Práca s textom
 Tri cvičenia na konci
 
-## [TEST 01 (slido)](https://app.sli.do/event/mfg1kyKNEqqjrKzY5DSrgN)
+## [TEST 01](https://forms.gle/psFdEVvXcSuXBqPn9)
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/3da21c01-5ca3-4497-924f-e0fadd0bde78" />
 
 # 02 Proměnné a datové typy (LMS: Data types in Python)
@@ -33,7 +33,7 @@ Tri cvičenia na konci
 9. Tři ukázkové buňky s pokusy použít for, if a class jako názvy proměnných
 10. Vysvětlení chyby - že Python vrátí SyntaxError: invalid syntax
 
-### [TEST 02 Datové typy(slido)](https://app.sli.do/event/11x7m15nqAsVDkFt1yMJFP)
+### [TEST 02 Datové typy](https://forms.gle/9CvKDaq58zNKA42M6)
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/5e71778a-0bac-4994-abe5-2b0cdf99708f" />
 
 ### [Notebook 02_02 Operace s čísly](https://github.com/danakozakova/Python-CodersLab/blob/main/02_02_operace_s_cisly.ipynb)
