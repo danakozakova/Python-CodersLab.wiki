@@ -1,4 +1,4 @@
-# 01 JupyterLab - prostředí (LMS: Introduction to programming / Python)
+# 01 LMS: Introduction to programming / Python (JupyterLab - prostředí)
 [LMS](https://lms.coderslab.cz/material/304/4-2/813410f1-5b9a-4f1d-82fe-ac63f6990b98)
 ## [Notebook 01 - Příprava na práci v **JupyterLab**: ](https://github.com/danakozakova/Python-CodersLab/blob/main/01_uvod_jupyter_lab.ipynb)
 1. Viacúrovňové nadpisy (H1, H2, H3) -  nastavovanie Markdown buniek
