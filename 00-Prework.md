@@ -113,7 +113,7 @@ Tri cvičenia na konci
 * Pravdivostní hodnoty v Pythonu
 
 ## Cyklus FOR
-### [Notebook 04_02 Cyklus FOR](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_for)
+### [Notebook 04_02 Cyklus FOR](https://github.com/danakozakova/Python-CodersLab/blob/main/04_02_cyklus_for.ipnb)
 * Procházení seznamů, stringů
 * Funkce range() (všechny varianty)
 * Vnořené cykly
