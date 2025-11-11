@@ -1,5 +1,6 @@
 # 02 LMS: Data types in Python - Proměnné a datové typy
 [LMS](https://lms.coderslab.cz/material/304/4-2/54668b88-7385-43c6-a581-64898a460c2f)
+
 ## Numerické datové typy
 ### [Notebook 02_01 Proměnné a datové typy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_01_promenne_a_typy.ipynb)
 1. Zjišťování typů - ukázky s type() pro int, float, str
@@ -33,7 +34,7 @@
 7. Chyby - dělení nulou (ZeroDivisionError)
 8. Zkrácené operátory (+=, -=, *=, /=, **=)
 
-## [TEST 02_02 Operace s čísly ](https://forms.gle/dg2DCTcv1ZKniMaL7)
+### [TEST 02_02 Operace s čísly ](https://forms.gle/dg2DCTcv1ZKniMaL7)
 
 ## Stringy a seznamy
 ### [Notebook 02_03 Stringy a seznamy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_stringy_a_seznamy.ipynb)
@@ -67,4 +68,4 @@
 ** Kontrola:**
 * Operátor in a not in
 
-### [TEST 04 Textové řetězce a seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
+### [TEST 02_03 Textové řetězce a seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
