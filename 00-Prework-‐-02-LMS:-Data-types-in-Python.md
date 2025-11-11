@@ -68,7 +68,7 @@
 * Odebírání: .remove(), .pop()
 * Rozdíly mezi append() a extend() (s ukázkami)
 
-** Kontrola:**
+**Kontrola:**
 * Operátor in a not in
 
 ## [TEST 02_03 Textové řetězce a seznamy](https://forms.gle/UsnmXNAcmgvzx6ns6)
