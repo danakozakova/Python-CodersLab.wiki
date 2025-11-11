@@ -1,12 +1,17 @@
 # Osnova
-## [00 Prework](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework)
+## [00 Prework 01 ‐ Introduction to programming](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-01-%E2%80%90-Introduction-to-programming)
+[LMS:
+Basics of Python programming - individual work
+> Introduction to programming / Introduction to Python](https://lms.coderslab.cz/material/304/4-2/4aef46ac-477d-4f3a-bd40-4498913a7dd8) 
 
-01 LMS: Introduction to programming / Python (JupyterLab - prostředí)
+LMS:
+Basics of Python programming - individual work
+> 
 
-[LMS](https://lms.coderslab.cz/material/304/4-2/813410f1-5b9a-4f1d-82fe-ac63f6990b98)
+LMS:
+Basics of Python programming - individual work
+> 
 
-02 LMS: Data types in Python - Proměnné a datové typy
-
-[LMS](https://lms.coderslab.cz/material/304/4-2/54668b88-7385-43c6-a581-64898a460c2f)
-
-## 
+LMS:
+Basics of Python programming - individual work
+> 
