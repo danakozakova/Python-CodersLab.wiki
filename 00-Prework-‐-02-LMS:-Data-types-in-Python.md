@@ -42,11 +42,13 @@
 * Víceřádkové stringy ("""...""")
 * Escape sekvence (\n, \t, \")
 * Raw stringy (r"...")
+
 **Operace:**
 * Spojování (+) a opakování (*)
 * Funkce len()
 * Indexování (pozitivní i negativní)
 * F-stringy pro formátování
+
 **Metody:**
 * .upper(), .lower(), .capitalize(), .strip()
 * Vysvětlení, že stringy jsou immutable
@@ -57,12 +59,15 @@
 * Indexování (pozitivní i negativní)
 * Změna prvků (seznamy jsou mutable)
 * Funkce len()
+
 **Operace:**
 * Spojování (+) a opakování (*)
+
 **Metody:**
 * Přidávání: .append(), .extend(), .insert()
 * Odebírání: .remove(), .pop()
 * Rozdíly mezi append() a extend() (s ukázkami)
+
 ** Kontrola:**
 * Operátor in a not in
 
