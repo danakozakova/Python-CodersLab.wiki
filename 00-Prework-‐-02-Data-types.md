@@ -1,4 +1,4 @@
-# 02 LMS: Data types in Python - Proměnné a datové typy
+# 02 LMS: Data types in Python
 [LMS](https://lms.coderslab.cz/material/304/4-2/54668b88-7385-43c6-a581-64898a460c2f)
 
 ## Numerické datové typy
