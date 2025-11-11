@@ -34,7 +34,7 @@ Tri cvičenia na konci
 9. Tři ukázkové buňky s pokusy použít for, if a class jako názvy proměnných
 10. Vysvětlení chyby - že Python vrátí SyntaxError: invalid syntax
 
-### [TEST 02 Datové typy](https://forms.gle/9CvKDaq58zNKA42M6)
+### [TEST 02_01 Datové typy](https://forms.gle/9CvKDaq58zNKA42M6)
 
 ### [Notebook 02_02 Operace s čísly](https://github.com/danakozakova/Python-CodersLab/blob/main/02_02_operace_s_cisly.ipynb)
 1. Základní aritmetické operace (+, -, *, /)
@@ -46,7 +46,7 @@ Tri cvičenia na konci
 7. Chyby - dělení nulou (ZeroDivisionError)
 8. Zkrácené operátory (+=, -=, *=, /=, **=)
 
-## [TEST 03 Operace s čísly ](https://forms.gle/dg2DCTcv1ZKniMaL7)
+## [TEST 02_02 Operace s čísly ](https://forms.gle/dg2DCTcv1ZKniMaL7)
 
 ## Stringy a seznamy
 ### [Notebook 02_03 Stringy a seznamy](https://github.com/danakozakova/Python-CodersLab/blob/main/02_03_stringy_a_seznamy.ipynb)
