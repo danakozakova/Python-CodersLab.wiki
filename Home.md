@@ -13,10 +13,10 @@ Basics of Python programming - individual work
 
 LMS:
 Basics of Python programming - individual work
-> 
+> [Python standard library](https://lms.coderslab.cz/material/304/4-2/c931b3e7-42a2-450f-8ef5-58399bfdfe60)
 
 ## [00 Prework ‐ 04 LMS: Flow Control](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-04-LMS:-Flow-Control)
 
 LMS:
 Basics of Python programming - individual work
-> 
+> [Program flow control](https://lms.coderslab.cz/material/304/4-2/f5d3a343-f869-430a-869b-d5a3cd5a36bb)
