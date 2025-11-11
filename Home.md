@@ -1,5 +1,5 @@
 # Osnova
-## [Prework](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework)
+## [00 Prework](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework)
 
 01 LMS: Introduction to programming / Python (JupyterLab - prostředí)
 
