@@ -22,6 +22,7 @@
 
 ### [TEST 02_01 Datové typy](https://forms.gle/9CvKDaq58zNKA42M6)
 
+## Operace s čísly
 ### [Notebook 02_02 Operace s čísly](https://github.com/danakozakova/Python-CodersLab/blob/main/02_02_operace_s_cisly.ipynb)
 1. Základní aritmetické operace (+, -, *, /)
 2. Celočíselné dělení (//) s vysvětlením rozdílu oproti běžnému dělení
