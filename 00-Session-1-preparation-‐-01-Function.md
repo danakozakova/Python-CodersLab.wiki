@@ -7,4 +7,9 @@
 # Classes and objects
 [LMS](https://lms.coderslab.cz/material/304/4-4/0f7a5cc7-e050-463f-9f0c-ba46825affec)
 
-#
+#Libraries
+[LMS](https://lms.coderslab.cz/material/304/4-4/2ba06edc-0518-48da-a596-61159bcd2408)
+## Openxyl
+* práce s Excel soubormi (xlxs, xlsm)
+### Csv
+* práce s .csv soubormi
