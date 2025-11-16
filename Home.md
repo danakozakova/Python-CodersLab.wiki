@@ -1,4 +1,4 @@
-# Osnova
+# Prework
 ## [00 Prework ‐ 01 LMS: Introduction to programming](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-01-LMS:-Introduction-to-programming)
 LMS:
 Basics of Python programming - individual work
