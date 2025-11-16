@@ -28,3 +28,6 @@ requests = konkrétna knižnica na prácu s HTTP
 [LMS](https://lms.coderslab.cz/material/304/4-4/2dc8951d-feb1-41b7-9544-8121aa9a2d3b)
 ## [Notebook 02 Advanced data types](https://github.com/danakozakova/Python-CodersLab/blob/main/00_Session_1_Preparation/02_Advanced_data_types.ipynb)
 
+# LMS Testy
+## [LMS Test 1 Libraries and data types] (https://lms.coderslab.cz/material/304/4-4/71b230f5-a6a1-4ce2-a64c-5322587726fc)
+## [LMS Test 2 Lists and dictionaries] (https://lms.coderslab.cz/material/304/4-4/2012f108-16f2-4398-9817-5a5caf0cb835)
