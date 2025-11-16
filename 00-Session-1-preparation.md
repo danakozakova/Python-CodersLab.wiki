@@ -6,6 +6,7 @@
 
 # Classes and objects
 [LMS](https://lms.coderslab.cz/material/304/4-4/0f7a5cc7-e050-463f-9f0c-ba46825affec)
+## [LMS - Notebook Exercise 2 Objects - etudy](https://github.com/danakozakova/Python-CodersLab/blob/main/00_Session_1_Preparation/Exercise_2_Objects_etudy.ipynb)
 
 # Libraries
 [LMS](https://lms.coderslab.cz/material/304/4-4/2ba06edc-0518-48da-a596-61159bcd2408)
