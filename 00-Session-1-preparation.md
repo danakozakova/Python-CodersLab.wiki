@@ -10,17 +10,11 @@
 
 # Libraries
 [LMS](https://lms.coderslab.cz/material/304/4-4/2ba06edc-0518-48da-a596-61159bcd2408)
-## Openxyl
+**Openxyl**
 * práce s Excel soubormi (xlxs, xlsm)
-### Csv
+**Csv**
 * práce s .csv soubormi
-
-# Advanced data types
-[LMS](https://lms.coderslab.cz/material/304/4-4/2dc8951d-feb1-41b7-9544-8121aa9a2d3b)
-## [Notebook 02 Advanced data types](https://github.com/danakozakova/Python-CodersLab/blob/main/00_Session_1_Preparation/02_Advanced_data_types.ipynb)
-
-# Libraries and data types
-[LMS](https://lms.coderslab.cz/material/304/4-4/71b230f5-a6a1-4ce2-a64c-5322587726fc)
+## [LMS - Notebook Exercise 1 Libraries](https://github.com/danakozakova/Python-CodersLab/blob/main/00_Session_1_Preparation/Exercise_1_Libraries.ipynb)
 
 `pip install requests`
 
@@ -29,3 +23,9 @@
 * Bez výkričníka by to nefungovalo - Python by si myslel, že pip je Python premenná.
 pip install = nainštaluj Python balíček
 requests = konkrétna knižnica na prácu s HTTP
+
+
+# Advanced data types
+[LMS](https://lms.coderslab.cz/material/304/4-4/2dc8951d-feb1-41b7-9544-8121aa9a2d3b)
+## [Notebook 02 Advanced data types](https://github.com/danakozakova/Python-CodersLab/blob/main/00_Session_1_Preparation/02_Advanced_data_types.ipynb)
+
