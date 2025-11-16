@@ -1,4 +1,4 @@
-# Prework
+# Osnova
 ## [00 Prework ‐ 01 LMS: Introduction to programming](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-01-LMS:-Introduction-to-programming)
 LMS:
 Basics of Python programming - individual work
@@ -20,3 +20,9 @@ Basics of Python programming - individual work
 LMS:
 Basics of Python programming - individual work
 > [Program flow control](https://lms.coderslab.cz/material/304/4-2/f5d3a343-f869-430a-869b-d5a3cd5a36bb)
+
+## [00 Session 1 preparation](https://github.com/danakozakova/Python-CodersLab/wiki/00-Session-1-preparation)
+
+LMS:
+
+> [Session 1 Preparation](https://lms.coderslab.cz/material/304/4-4/76f79892-7ccf-44dc-b35d-90c95e4c53ba)
