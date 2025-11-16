@@ -23,6 +23,6 @@ Basics of Python programming - individual work
 
 ## [00 Session 1 preparation](https://github.com/danakozakova/Python-CodersLab/wiki/00-Session-1-preparation)
 
-LMS:
-
+LMS: 
+Session 1 preparation
 > [Session 1 Preparation](https://lms.coderslab.cz/material/304/4-4/76f79892-7ccf-44dc-b35d-90c95e4c53ba)
