@@ -6,7 +6,7 @@
 
 # Classes and objects
 [LMS](https://lms.coderslab.cz/material/304/4-4/0f7a5cc7-e050-463f-9f0c-ba46825affec)
-## Exercise [LMS - Notebook Exercise 2 Objects - etudy](https://github.com/danakozakova/Python-CodersLab/blob/main/00_Session_1_Preparation/Exercise_2_Objects_etudy.ipynb)
+## [LMS - Notebook Exercise 2 Objects - etudy](https://github.com/danakozakova/Python-CodersLab/blob/main/00_Session_1_Preparation/Exercise_2_Objects_etudy.ipynb)
 
 # Libraries
 [LMS](https://lms.coderslab.cz/material/304/4-4/2ba06edc-0518-48da-a596-61159bcd2408)
@@ -23,7 +23,6 @@
 * Bez výkričníka by to nefungovalo - Python by si myslel, že pip je Python premenná.
 pip install = nainštaluj Python balíček
 requests = konkrétna knižnica na prácu s HTTP
-
 
 # Advanced data types
 [LMS](https://lms.coderslab.cz/material/304/4-4/2dc8951d-feb1-41b7-9544-8121aa9a2d3b)
