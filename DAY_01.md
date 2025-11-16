@@ -8,12 +8,12 @@
 
 # Dictionaries
 [LMS](https://lms.coderslab.cz/material/304/5-1/7fd6048f-f85d-42a3-bbe2-16a889d70535?page=1)
-## [Notebook ](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_1/Day1_03_dictionaries.ipynb)
+## [Notebook Dictionaries ](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_1/Day1_03_dictionaries.ipynb)
 
 # Keyword in
 [LMS](https://lms.coderslab.cz/material/304/5-1/70586041-4cd2-4dd6-83ae-63cdc98d6deb?page=1)
-## [Notebook ](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_1/Day1_04_keyword_in.ipynb)
+## [Notebook Keyword in ](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_1/Day1_04_keyword_in.ipynb)
 
 # Text strings
 [LMS](https://lms.coderslab.cz/material/304/5-1/4d45a21b-a603-4e8f-ab3b-3416fc3699de?page=1)
-## [Notebook ](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_1/Day1_05_text_strings.ipynb)
+## [Notebook Text strings](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_1/Day1_05_text_strings.ipynb)
