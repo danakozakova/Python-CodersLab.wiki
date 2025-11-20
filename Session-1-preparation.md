@@ -1,3 +1,6 @@
+# DATA
+[zip for Session 1](https://lms.coderslab.cz/material/304/4-4/ca6c1749-e45d-4f48-8a0e-3aaceb263de7)
+
 # Functions
 [LMS](https://lms.coderslab.cz/material/304/4-4/76f79892-7ccf-44dc-b35d-90c95e4c53ba)
 ## [Notebook 01 Functions](https://github.com/danakozakova/Python-CodersLab/blob/main/00_Session_1_Preparation/01_Functions.ipynb)
