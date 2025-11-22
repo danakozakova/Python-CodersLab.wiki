@@ -22,7 +22,7 @@ LMS:
 Basics of Python programming - individual work
 > [Program flow control](https://lms.coderslab.cz/material/304/4-2/f5d3a343-f869-430a-869b-d5a3cd5a36bb)
 
-## [00 Session 1 preparation](https://github.com/danakozakova/Python-CodersLab/wiki/01-Session-1-preparation)
+## [01 Session 1 preparation](https://github.com/danakozakova/Python-CodersLab/wiki/01-Session-1-preparation)
 
 LMS: 
 Session 1 preparation - Session 1 introduction
