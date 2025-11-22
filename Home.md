@@ -35,8 +35,6 @@ Functions, lists, dictionaries and strings
 
 ## [DAY 2](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_02)
 
-### [Files for day 2](https://lms.coderslab.cz/material/304/5-4/2eed987a-0b82-45f2-9eb4-ae8445445884)
-
 LMS: 
 OOP, files, exceptions and regular expressions
 > [DAY 2](https://lms.coderslab.cz/material/304/5-2/7fe34265-0bd2-4670-ae2e-17db4d2c04f9)
@@ -44,7 +42,7 @@ OOP, files, exceptions and regular expressions
 ## [DAY 4](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_04)
 LMS: 
 API
-> [DAY 4]()
+> [DAY 4](https://lms.coderslab.cz/material/304/5-6/abad1cc0-2836-492c-8bdb-622cc114a31a)
 
 ######
 
