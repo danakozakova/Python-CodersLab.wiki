@@ -7,15 +7,13 @@
 > ## [Notebook 01 JSON](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_4/Day_4_01_JSON.ipynb)
 
 # API
-[LMS](https://lms.coderslab.cz/material/304/5-4/73f881a1-b150-4fb8-9502-201eaed8454a)
-## [Notebook 02 API](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_4/Day_4_02_API.ipynb)
+> [LMS](https://lms.coderslab.cz/material/304/5-4/73f881a1-b150-4fb8-9502-201eaed8454a)
+> ## [Notebook 02 API](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_4/Day_4_02_API.ipynb)
 
 # API JSON
-[LMS](https://lms.coderslab.cz/material/304/5-6/fbcd68c6-7763-42b1-ae15-4c9678e2ce49?page=1)
-## [Notebook 03 xxx]()
-## [03 xxx Exercises]()
+> [LMS](https://lms.coderslab.cz/material/304/5-6/fbcd68c6-7763-42b1-ae15-4c9678e2ce49?page=1)
+> ## [Notebook 03 API - JSON](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_4/Day_4_03_API_JSON.ipynb)
 
 # API Autentifikacia
 [LMS](https://lms.coderslab.cz/material/304/5-6/1d117c53-4ae9-4d1a-87c6-81e69be917ec?page=1)
-## [Notebook 04 xxx]()
-## [04 xxx Exercises]()
+## [Notebook 04 API Autentifikácia](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_4/Day_4_04_API_Authentifikacia.ipynb)
