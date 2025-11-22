@@ -1,19 +1,15 @@
-# XXX
+# OOP
 [LMS]()
-## [Notebook 01 xxx]()
-## [01 xxx Exercises]()
+## [Notebook 01 OOP](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_2/Day2_01_OOP_uvod.ipynb)
 
-# XXX
+# Files
 [LMS]()
-## [Notebook 02 xxx]()
-## [02 xxx Exercises]()
+## [Notebook 02 Files](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_2/Day2_02_Files.ipynb)
 
-# XXX
+# Exception handling
 [LMS]()
-## [Notebook 03 xxx]()
-## [03 xxx Exercises]()
+## [Notebook 03 Exception handling](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_2/Day2_03_Exception_handling.ipynb)
 
-# XXX
+# Regular expressions
 [LMS]()
-## [Notebook 04 xxx]()
-## [04 xxx Exercises]()
+## [Notebook 04 Regular expressions](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_2/Day2_04_Regular_expressions.ipynb)
