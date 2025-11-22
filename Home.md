@@ -34,13 +34,16 @@ Functions, lists, dictionaries and strings
 > [DAY 1](https://lms.coderslab.cz/material/304/5-1/8b40a5eb-a0a9-41fb-bb60-0bfba4121592?page=1)
 
 ## [DAY 2](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_02)
+
+### [Files for day 2](https://lms.coderslab.cz/material/304/5-4/2eed987a-0b82-45f2-9eb4-ae8445445884)
+
 LMS: 
-XXX
-> [DAY 2](XXX)
+OOP, files, exceptions and regular expressions
+> [DAY 2](https://lms.coderslab.cz/material/304/5-2/7fe34265-0bd2-4670-ae2e-17db4d2c04f9)
 
 ## [DAY 4](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_04)
 LMS: 
-XXX
+API
 > [DAY 4]()
 
 ######
