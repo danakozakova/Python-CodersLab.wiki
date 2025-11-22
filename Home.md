@@ -28,8 +28,8 @@ LMS:
 Session 1 preparation - Session 1 introduction
 > [Session 1 Preparation](https://lms.coderslab.cz/material/304/4-4/76f79892-7ccf-44dc-b35d-90c95e4c53ba)
 
-## [DAY 1](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_01)
+## DAY 01
 
 LMS: 
-DAY 1
+[DAY 1](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_01)
 > [DAY 1](https://lms.coderslab.cz/material/304/5-1/8b40a5eb-a0a9-41fb-bb60-0bfba4121592?page=1)
