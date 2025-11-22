@@ -15,5 +15,5 @@
 > ## [Notebook 03 API - JSON](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_4/Day_4_03_API_JSON.ipynb)
 
 # API Autentifikacia
-[LMS](https://lms.coderslab.cz/material/304/5-6/1d117c53-4ae9-4d1a-87c6-81e69be917ec?page=1)
-## [Notebook 04 API Autentifikácia](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_4/Day_4_04_API_Authentifikacia.ipynb)
+> [LMS](https://lms.coderslab.cz/material/304/5-6/1d117c53-4ae9-4d1a-87c6-81e69be917ec?page=1)
+> ## [Notebook 04 API Autentifikácia](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_4/Day_4_04_API_Authentifikacia.ipynb)
