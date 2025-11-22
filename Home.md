@@ -1,27 +1,28 @@
 # Osnova
-## [00 Prework ‐ 01 LMS: Introduction to programming](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-01-LMS:-Introduction-to-programming)
+## Prework
+### [00 Prework ‐ 01 LMS: Introduction to programming](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-01-LMS:-Introduction-to-programming)
 LMS:
 Basics of Python programming - individual work
 > [Introduction to programming / Introduction to Python](https://lms.coderslab.cz/material/304/4-2/4aef46ac-477d-4f3a-bd40-4498913a7dd8) 
 
-## [00 Prework ‐ 02 LMS: Data types in Python](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-02-LMS:-Data-types-in-Python)
+### [00 Prework ‐ 02 LMS: Data types in Python](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-02-LMS:-Data-types-in-Python)
 LMS:
 Basics of Python programming - individual work
 > [Data types in Python](https://lms.coderslab.cz/material/304/4-2/54668b88-7385-43c6-a581-64898a460c2f)
 
-## [00 Prework ‐ 03 LMS: Standard library](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-03-LMS:-Standard-library)
+### [00 Prework ‐ 03 LMS: Standard library](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-03-LMS:-Standard-library)
 
 LMS:
 Basics of Python programming - individual work
 > [Python standard library](https://lms.coderslab.cz/material/304/4-2/c931b3e7-42a2-450f-8ef5-58399bfdfe60)
 
-## [00 Prework ‐ 04 LMS: Flow Control](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-04-LMS:-Flow-Control)
+### [00 Prework ‐ 04 LMS: Flow Control](https://github.com/danakozakova/Python-CodersLab/wiki/00-Prework-%E2%80%90-04-LMS:-Flow-Control)
 
 LMS:
 Basics of Python programming - individual work
 > [Program flow control](https://lms.coderslab.cz/material/304/4-2/f5d3a343-f869-430a-869b-d5a3cd5a36bb)
 
-## [00 Session 1 preparation](https://github.com/danakozakova/Python-CodersLab/wiki/00-Session-1-preparation)
+### [00 Session 1 preparation](https://github.com/danakozakova/Python-CodersLab/wiki/00-Session-1-preparation)
 
 LMS: 
 Session 1 preparation - Session 1 introduction
