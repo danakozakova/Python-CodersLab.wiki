@@ -32,3 +32,20 @@ Session 1 preparation - Session 1 introduction
 LMS: 
 Functions, lists, dictionaries and strings
 > [DAY 1](https://lms.coderslab.cz/material/304/5-1/8b40a5eb-a0a9-41fb-bb60-0bfba4121592?page=1)
+
+## [DAY 2](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_02)
+LMS: 
+XXX
+> [DAY 2](XXX)
+
+## [DAY 4](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_04)
+LMS: 
+XXX
+> [DAY 4]()
+
+######
+
+## [DAY 5](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_05)
+LMS: 
+XXX
+> [DAY 5]()
