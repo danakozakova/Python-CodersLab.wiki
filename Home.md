@@ -33,6 +33,8 @@ LMS:
 Functions, lists, dictionaries and strings
 > [DAY 1](https://lms.coderslab.cz/material/304/5-1/8b40a5eb-a0a9-41fb-bb60-0bfba4121592?page=1)
 
+## [Cheatsheet - Základní příkazy](https://github.com/danakozakova/Python-CodersLab/blob/main/python_cheatsheet.pdf)
+
 ## [DAY 2](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_02)
 
 LMS: 
