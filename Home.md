@@ -46,9 +46,14 @@ LMS:
 API
 > [DAY 4](https://lms.coderslab.cz/material/304/5-6/abad1cc0-2836-492c-8bdb-622cc114a31a)
 
-######
+## [02 Session 2 preparation](https://github.com/danakozakova/Python-CodersLab/wiki/02-Session-2-preparation)
+
+LMS: 
+Session 3 preparation - Session 3 introduction
+> [Session 3 Preparation](https://lms.coderslab.cz/material/304/5-8/792279f7-0a41-44dc-b512-b6d16911faff)
+
 
 ## [DAY 5](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_05)
 LMS: 
-XXX
-> [DAY 5]()
+Pandas
+> [DAY 5](https://lms.coderslab.cz/material/304/5-9/a9dc5c3c-c3bc-441b-b007-b5b437703345?page=1)
