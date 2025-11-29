@@ -1,5 +1,5 @@
 # Dáta pre Day 5
-> [Zip v LMS](https://lms.coderslab.cz/material/304/5-8/59f1f167-fed1-4ea9-a737-e7f641587cb2)
+> rovnaké ako pre Session 2  preparation
 
 # Filtering data
 > [LMS](https://lms.coderslab.cz/material/304/5-9/a9dc5c3c-c3bc-441b-b007-b5b437703345?page=1)
