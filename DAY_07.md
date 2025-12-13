@@ -1,3 +1,6 @@
+# Preparation
+> [Plot preparation](https://github.com/danakozakova/Python-CodersLab/blob/main/03_Session_4_Preparation/Session4_Introduction_Plots.ipynb)
+
 # Dáta pre Day 7
 > [zip for Session 4](https://lms.coderslab.cz/material/304/5-12/5c6c4727-12ff-40b3-bf48-5102039e6914)
 >
