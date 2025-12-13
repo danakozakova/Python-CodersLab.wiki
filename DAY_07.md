@@ -1,7 +1,7 @@
 # Dáta pre Day 7
 > [zip for Session 4](https://lms.coderslab.cz/material/304/5-12/5c6c4727-12ff-40b3-bf48-5102039e6914)
 >
-> [nebo soubory odsud] (https://github.com/danakozakova/Python-CodersLab/tree/main/Day_7/Plots_data)
+> [nebo soubory odsud](https://github.com/danakozakova/Python-CodersLab/tree/main/Day_7/Plots_data)
 
 # Generating 2D charts
 > [LMS](https://lms.coderslab.cz/material/304/5-13/3b03d468-bbaa-4030-b7a8-907dd3612b52?page=1)
