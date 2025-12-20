@@ -57,3 +57,18 @@ Session 3 preparation - Session 3 introduction
 LMS: 
 Pandas
 > [DAY 5](https://lms.coderslab.cz/material/304/5-9/a9dc5c3c-c3bc-441b-b007-b5b437703345?page=1)
+
+## [DAY 6](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_06)
+LMS: 
+Pandas cont.
+> [DAY 6](https://lms.coderslab.cz/material/304/5-10/b30f0b1e-e91b-4c7d-a624-5f8ffcc949b5?page=1)
+
+## [DAY 7](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_07)
+LMS: 
+Plots
+> [DAY 7](https://lms.coderslab.cz/material/304/5-13/3b03d468-bbaa-4030-b7a8-907dd3612b52)
+
+## [DAY 8](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_08)
+LMS: 
+Web scraping
+> [DAY 8](https://lms.coderslab.cz/material/304/5-14/e2a068bf-5786-40db-9897-1e2cdbe7172b?page=1)
