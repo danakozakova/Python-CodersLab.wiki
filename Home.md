@@ -72,3 +72,8 @@ Plots
 LMS: 
 Web scraping
 > [DAY 8](https://lms.coderslab.cz/material/304/5-14/e2a068bf-5786-40db-9897-1e2cdbe7172b?page=1)
+
+## [DAY 9](https://github.com/danakozakova/Python-CodersLab/wiki/DAY_09)
+LMS: 
+Creating PDF
+> [DAY 9](https://lms.coderslab.cz/material/304/5-17/cf2c65b0-2d68-48f7-a08f-c14270b17175?page=1)
