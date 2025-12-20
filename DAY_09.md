@@ -15,8 +15,4 @@
 
 # Tables
 > [LMS](https://lms.coderslab.cz/material/304/5-17/25bda1ec-e42c-41d0-8448-97a0a705c13c?page=1)
-> ## [Notebook 03 Tables]()
-
-# Aditional plot elements
-> [LMS](https://lms.coderslab.cz/material/304/5-13/7f514729-c9f3-4c8e-9415-6a1d227c1823?page=1)
-> ## [Notebook 04 Aditional_elements](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_7/Day_7_04_Additional_plot_elements.ipynb)
+> ## [Notebook 03 Tables](https://github.com/danakozakova/Python-CodersLab/blob/main/Day_9/Day_9_03_Tables.ipynb)
